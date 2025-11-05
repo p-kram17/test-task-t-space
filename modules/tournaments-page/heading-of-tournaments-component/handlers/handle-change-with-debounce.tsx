@@ -1,5 +1,5 @@
 import { ChangeEvent } from "react";
-import { useFetchDataStore } from "../../global-only-for-this-page/store/use-fetch-data-store";
+import { useFetchDataStore } from "../../global-on-page/store/use-fetch-data-store";
 import { debounce } from "@/shared/lib/debounce";
 
 const debouncedSetTitle = debounce((value: string) => {

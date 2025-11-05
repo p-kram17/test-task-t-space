@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import { kyInstance } from "@/shared/lib/ky-instance";
-import { useFetchDataStore } from "../../global-only-for-this-page/store/use-fetch-data-store";
+import { useFetchDataStore } from "../../global-on-page/store/use-fetch-data-store";
 
 export interface Tournament {
   id: string | number;
